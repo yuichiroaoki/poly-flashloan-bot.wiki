@@ -7,4 +7,3 @@
 | 4  | Polycat  |
 | 5  | Apeswap  |
 | 6  | Waultswap  |
-| 8  | DODO  |
